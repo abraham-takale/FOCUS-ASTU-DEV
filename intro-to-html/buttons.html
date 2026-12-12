@@ -1,5 +1,5 @@
 <style>
-  .subscribe-styl {
+  .subscribe-tyl {
     background-color: rgb(200, 0, 0);
     color: white;
     border: none;
@@ -11,13 +11,13 @@
     transition:
       background-color 0s,
       color 0s,
-      opacity 0s;
+      opacity 0.s;
     box-shadow: 10px 10px 10px red;
   }
-  .subscribe-styl:hover {
+  .subscribe-tyl:hover {
     opacity: 0.3;
   }
-  .subscribe-styl:active {
+  .subscribe-tyl:active {
     opacity: 0.8;
   }
   .join-button:hover {
@@ -61,7 +61,59 @@
     background-color: green;
     color: red;
   }
+  a {
+    text-decoration: none;
+    color: inherit;
+  }
+ .hero-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+}
+
+.hero-right {
+  width: 400px;
+  min-height: 50px;
+  background-color: white;
+  border: 1px solid #dce5f2;
+  border-radius: 20px;
+  padding: 30px;
+
+  margin-left: 10px;
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+.social-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
 </style>
-<button class="subscribe-styl">SUBSCRIBE</button>
-<button class="join-button">JOIN</button>
-<button class="tweet-button">Tweet</button>
+<div class="hero-container">
+
+  <div class="hero-right">
+
+    <div class="social-links">
+      <button class="subscribe-tyl">
+        <a href="mailto:abrahamtakale531@gmail.com">Gmail</a>
+      </button>
+
+      <button class="join-button">
+        <a href="https://www.linkedin.com/in/Abraham" target="_blank">
+          Linkedin
+        </a>
+      </button>
+
+      <button class="tweet-button">
+        <a href="https://github.com/abraham-takale" target="_blank">
+          Github
+        </a>
+      </button>
+    </div>
+
+  </div>
+
+</div>

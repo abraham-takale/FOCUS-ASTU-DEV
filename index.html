@@ -1,12 +1,36 @@
 <!doctype html>
-<html lang="en">
+<html>
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <title>JavaScript Practice</title>
   </head>
   <body>
-    <h1>FOCUS DEV</h1>
-    <p>Abraham</p>
+    <h1>JavaScript Practice</h1>
+
+    <p id="output"></p>
+
+    <script>
+      let name = "Abrahaam";
+      let university = "ASTU";
+
+      let result = `
+            My name is ${name}<br>
+            My university is ${university}<br>
+            Sum: ${10 + 20}
+        `;
+
+      document.getElementById("output").innerHTML = result;
+
+      console.log("JavaScript is working!");
+      alert("Welcome to JavaScript!");
+    </script>
+    <h1 id="studentName">Unknown Student</h1>
+
+    <button onclick="changeName()">Change Name</button>
+
+    <script>
+      function changeName() {
+        document.getElementById("studentName").innerHTML = "Abrahaam";
+      }
+    </script>
   </body>
 </html>
