@@ -15,7 +15,7 @@ let b = 20;
 console.log("Sum:", a + b);
 console.log("Hello, World!");
 
-let nam = "Abrahaam";
+let nam = "Abraham";
 let university = "ASTU";
 
 console.log("My name is:", nam);
