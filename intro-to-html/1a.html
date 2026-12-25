@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JSX vs DOM</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <button>Click</button>
+    <script src="https://unpkg.com/supersimpledev/babel.js"></script>
+    <script type="text/babel">
+      const button = (
+        <button>
+          JSX allows us to write HTML directly in JavaScript. JSX is a shortcut
+          compared to DOM manipulation. JSX is inhanced vertion of js JSX is
+          more usable in React. However, browsers don't understand JSX directly.
+          Babel translates JSX into JavaScript. [to do that we need to BABEL
+          external library]
+        </button>
+      );
+      const root = document.createElement("root");
+      root.appendChild(button);
+    </script>
+  </body>
+</html>
